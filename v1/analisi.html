@@ -95,8 +95,8 @@
       <div class="acords" data-acords>
         <p class="eines-acord"><button type="button" class="btn-text" data-desplega>Desplega-ho tot</button></p>
         <details class="acord" open>
-          <summary><span class="num" aria-hidden="true">1</span><span class="titol"><strong>Comanda i registre</strong><span class="avanc">M1 · Una sola introducció de la comanda</span></span><span class="cat">Resolució de problemes</span></summary>
-          <div class="acord-cos"><p>El comercial (des del mòbil o la tauleta) o televenda introdueix la comanda directament al sistema. Desapareixen la llibreta i la transcripció a mà.</p><p><strong>Per què:</strong> S'elimina un pas redundant que només servia per repetir una dada i s'evita la principal font d'errors i devolucions.</p></div>
+          <summary><span class="num" aria-hidden="true">1</span><span class="titol"><strong>Comanda i registre</strong><span class="avanc">M1 · El client fa la comanda pel seu compte</span></span><span class="cat">Resolució de problemes</span></summary>
+          <div class="acord-cos"><p>El client fa la comanda des del dispositiu que use (tauleta o ordinador) o des del seu propi programa de gestió, i la comanda entra directament a l'ERP. Les que encara arriben per telèfon, televenda les registra directament al sistema. Desapareixen la llibreta i la transcripció a mà.</p><p><strong>Per què:</strong> S'elimina un pas redundant que només servia per repetir una dada i s'evita la principal font d'errors i devolucions.</p></div>
         </details>
         <details class="acord">
           <summary><span class="num" aria-hidden="true">2</span><span class="titol"><strong>Estoc</strong><span class="avanc">M2 · Estoc actualitzat en temps real amb avís de reposició</span></span><span class="cat">Adopció de TIC</span></summary>
@@ -104,7 +104,7 @@
         </details>
         <details class="acord">
           <summary><span class="num" aria-hidden="true">3</span><span class="titol"><strong>Preparació</strong><span class="avanc">M3 · Procediment únic de preparació amb comprovació final</span></span><span class="cat">Anàlisi i millora</span></summary>
-          <div class="acord-cos"><p>Tot el personal de magatzem treballa amb una mateixa llista de preparació, ordenada per ruta i ubicació, i la comanda es comprova abans de carregar-la.</p><p><strong>Per què:</strong> Estandarditzar la manera de preparar evita que cada persona ho faça diferent i detecta els errors al magatzem, abans que arriben al client.</p></div>
+          <div class="acord-cos"><p>Tot el personal de magatzem treballa amb una mateixa llista de preparació, ordenada per ubicació, i la comanda es comprova abans de carregar-la.</p><p><strong>Per què:</strong> Estandarditzar la manera de preparar evita que cada persona ho faça diferent i detecta els errors al magatzem, abans que arriben al client.</p></div>
         </details>
         <details class="acord">
           <summary><span class="num" aria-hidden="true">4</span><span class="titol"><strong>Rutes i lliurament</strong><span class="avanc">M4 · Albarà de lliurament digital</span></span><span class="cat">Resolució de problemes</span></summary>
@@ -125,7 +125,7 @@
           <caption><strong>Taula 3.</strong> Problema detectat, millora proposada i categoria de millora per activitat</caption>
           <thead><tr><th scope="col">Activitat</th><th scope="col">Problema detectat</th><th scope="col">Millora proposada</th><th scope="col">Categoria</th></tr></thead>
           <tbody>
-          <tr><th scope="row">1 · Comanda i registre</th><td data-label="Problema detectat">P1 · Transcripció manual i doble introducció de la comanda</td><td data-label="Millora proposada">M1 · Una sola introducció de la comanda</td><td data-label="Categoria">Resolució de problemes <span class="nota">(eliminar tasques redundants)</span></td></tr>
+          <tr><th scope="row">1 · Comanda i registre</th><td data-label="Problema detectat">P1 · Transcripció manual i doble introducció de la comanda</td><td data-label="Millora proposada">M1 · El client fa la comanda pel seu compte, sense transcripció</td><td data-label="Categoria">Resolució de problemes <span class="nota">(eliminar tasques redundants)</span></td></tr>
           <tr><th scope="row">2 · Estoc</th><td data-label="Problema detectat">P2 · Estoc en Excel, actualitzat a final del dia</td><td data-label="Millora proposada">M2 · Estoc actualitzat en temps real amb avís de reposició</td><td data-label="Categoria">Adopció de programari o TIC <span class="nota">(automatització)</span></td></tr>
           <tr><th scope="row">3 · Preparació</th><td data-label="Problema detectat">P3 · Preparació sense comprovació final, amb l'albarà en paper</td><td data-label="Millora proposada">M3 · Procediment únic de preparació amb comprovació final</td><td data-label="Categoria">Anàlisi i millora <span class="nota">(estandarditzar el procés)</span></td></tr>
           <tr><th scope="row">4 · Rutes i lliurament</th><td data-label="Problema detectat">P4 · Albarans signats en paper que arriben tard a Administració</td><td data-label="Millora proposada">M4 · Albarà de lliurament digital</td><td data-label="Categoria">Resolució de problemes <span class="nota">(eliminar documentació i passos innecessaris)</span></td></tr>
@@ -138,7 +138,7 @@
 
     <div class="part" id="to-be" role="group" aria-labelledby="t-to-be">
       <h3 id="t-to-be" data-pas="Anàlisi · 3 / 4">Model TO-BE</h3>
-      <p>El procés millorat, modelat en BPMN 2.0 amb Camunda. Cada carril és un departament de l'empresa; el client és un participant extern que es comunica amb missatges. El model incorpora les millores M1 a M6.</p>
+      <p>El procés millorat, modelat en BPMN 2.0 amb Camunda. Cada carril és un departament de l'empresa; el client és un participant extern que es comunica amb missatges. El model incorpora les millores M1 a M6. L'assignació de rutes es manté com fins ara, perquè l'empresa la gestiona internament.</p>
       <p><strong>Activitats amb suport de l'ERP:</strong> les tasques en blau. La icona de dalt a l'esquerra indica el tipus:</p>
       <ul class="llista">
         <li><strong>Tasca d'usuari:</strong> una persona la fa amb l'ERP.</li>
@@ -148,25 +148,24 @@
       </ul>
       <figure class="figura">
         <div class="diagrama" tabindex="0" role="group" aria-label="Model TO-BE (es pot desplaçar horitzontalment)">
-          <img class="bpmn" src="img/to-be.svg" alt="Model TO-BE en BPMN 2.0 del procés de la comanda al cobrament, amb el participant Client i els carrils Comercial, Magatzem, Compres, Repartiment i Administració i finances" width="2890" height="1030">
+          <img class="bpmn" src="img/to-be.svg?v=2" alt="Model TO-BE en BPMN 2.0 del procés de la comanda al cobrament, amb el participant Client i els carrils Comercial, Magatzem, Compres, Repartiment i Administració i finances" width="2890" height="1030">
         </div>
-        <figcaption><strong>Figura 3.</strong> Model TO-BE del procés de la comanda al cobrament. <a href="img/to-be.svg" target="_blank" rel="noopener">Obri la imatge a mida completa</a></figcaption>
+        <figcaption><strong>Figura 3.</strong> Model TO-BE del procés de la comanda al cobrament. <a href="img/to-be.svg?v=2" target="_blank" rel="noopener">Obri la imatge a mida completa</a></figcaption>
       </figure>
     </div>
 
     <div class="part" id="requisits" role="group" aria-labelledby="t-requisits">
       <h3 id="t-requisits" data-pas="Anàlisi · 4 / 4">Requisits de l'ERP</h3>
-      <p>Per a cada tasca del model TO-BE que fa l'ERP hem redactat una història d'usuari amb criteris d'acceptació: <strong>14 en total</strong>. Nou són funcions estàndard que només cal parametritzar; <strong>cinc són diferencials</strong>, perquè depenen de com reparteix i cobra l'empresa:</p>
+      <p>Per a cada tasca del model TO-BE que fa l'ERP hem redactat una història d'usuari amb criteris d'acceptació: <strong>13 en total</strong>. Nou són funcions estàndard que només cal parametritzar; <strong>quatre són diferencials</strong>, perquè depenen de com treballa l'empresa amb els seus clients:</p>
       <ul class="llista">
-        <li><strong>HU05</strong> · Llista de preparació ordenada per ruta i per ubicació al magatzem.</li>
-        <li><strong>HU07</strong> · Assignació de cada comanda a una ruta, un vehicle i un conductor.</li>
-        <li><strong>HU08</strong> · Albarà signat pel client al mòbil del conductor.</li>
-        <li><strong>HU09</strong> · Cobrament i factura en el moment del lliurament.</li>
-        <li><strong>HU14</strong> · Quadre de cobraments, impagaments i marge per client i producte per a la direcció.</li>
+        <li><strong>HU01</strong> · El client fa la comanda des de la seua tauleta, ordinador o programa de gestió.</li>
+        <li><strong>HU07</strong> · Albarà signat pel client al mòbil del conductor.</li>
+        <li><strong>HU08</strong> · Cobrament i factura en el moment del lliurament.</li>
+        <li><strong>HU13</strong> · Quadre de cobraments, impagaments i marge per client i producte per a la direcció.</li>
       </ul>
-      <p class="alt"><strong>Exemple (HU08):</strong> «Com a conductor, vull que el client signe l'albarà al mòbil en el moment del lliurament, per a no haver de dur els albarans en paper a l'oficina.»</p>
-      <p><strong>Dades diferencials</strong> que l'ERP ha de poder guardar: ruta i ordre de visita del client, vehicle i conductor, ubicació de l'article, forma de cobrament del client, estat de comprovació de la comanda, signatura i incidències del lliurament, i cobraments del conductor.</p>
-      <p><a class="boto boto-fosc" href="docs/requisits-erp.pdf" target="_blank" rel="noopener">Document complet de requisits (PDF)</a></p>
+      <p class="alt"><strong>Exemple (HU07):</strong> «Com a conductor, vull que el client signe l'albarà al mòbil en el moment del lliurament, per a no haver de dur els albarans en paper a l'oficina.»</p>
+      <p><strong>Dades diferencials</strong> que l'ERP ha de poder guardar: accés del client a les comandes en línia, forma de cobrament del client, estat de comprovació de la comanda, signatura i incidències del lliurament, i cobraments del conductor.</p>
+      <p><a class="boto boto-fosc" href="docs/requisits-erp.pdf?v=2" target="_blank" rel="noopener">Document complet de requisits (PDF)</a></p>
     </div>
 
     <div class="part" id="referencies" role="group" aria-labelledby="t-referencies">
