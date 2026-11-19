@@ -51,13 +51,14 @@
           <li><a href="#problemes">Problemes</a></li>
           <li><a href="#millores">Millores</a></li>
           <li><a href="#to-be">Model TO-BE</a></li>
+          <li><a href="#requisits">Requisits de l'ERP</a></li>
           <li><a href="#referencies">Referències</a></li>
         </ol>
       </nav>
     </div>
 
     <div class="part" id="problemes" role="group" aria-labelledby="t-problemes">
-      <h3 id="t-problemes" data-pas="Anàlisi · 1 / 3">Identificació de problemes</h3>
+      <h3 id="t-problemes" data-pas="Anàlisi · 1 / 4">Identificació de problemes</h3>
       <p>Revisem cada activitat per comprovar si es fa correctament, quins problemes presenta i on cal prendre decisions amb informació fiable. Cada fila mostra el problema; en obrir-la, l'anàlisi completa.</p>
       <div class="acords" data-acords>
         <p class="eines-acord"><button type="button" class="btn-text" data-desplega>Desplega-ho tot</button></p>
@@ -104,7 +105,7 @@
     </div>
 
     <div class="part" id="millores" role="group" aria-labelledby="t-millores">
-      <h3 id="t-millores" data-pas="Anàlisi · 2 / 3">Propostes de millora</h3>
+      <h3 id="t-millores" data-pas="Anàlisi · 2 / 4">Propostes de millora</h3>
       <p>Per a cada activitat proposem almenys una millora, aplicant els principis de reenginyeria de processos (BPR) i les categories de Tallyfy (2020), <a href="https://tallyfy.com/business-process-improvement-ideas/" target="_blank" rel="noopener noreferrer">«8 Practical Business Process Improvement Ideas»</a>. Cada millora resol el problema amb el mateix número (M1 respon a P1, i així successivament).</p>
       <div class="acords" data-acords>
         <p class="eines-acord"><button type="button" class="btn-text" data-desplega>Desplega-ho tot</button></p>
@@ -153,7 +154,7 @@
     </div>
 
     <div class="part" id="to-be" role="group" aria-labelledby="t-to-be">
-      <h3 id="t-to-be" data-pas="Anàlisi · 3 / 3">Model TO-BE</h3>
+      <h3 id="t-to-be" data-pas="Anàlisi · 3 / 4">Model TO-BE</h3>
       <p>El procés millorat, modelat en BPMN 2.0 amb Camunda. Cada carril és un departament de l'empresa; el client és un participant extern que es comunica amb missatges. El model incorpora les millores M1 a M6.</p>
       <p><strong>Activitats amb suport de l'ERP:</strong> les tasques en blau. La icona de dalt a l'esquerra indica el tipus:</p>
       <ul class="llista">
@@ -170,12 +171,28 @@
       </figure>
     </div>
 
+    <div class="part" id="requisits" role="group" aria-labelledby="t-requisits">
+      <h3 id="t-requisits" data-pas="Anàlisi · 4 / 4">Requisits de l'ERP</h3>
+      <p>Per a cada tasca del model TO-BE que fa l'ERP hem redactat una història d'usuari amb criteris d'acceptació: <strong>14 en total</strong>. Nou són funcions estàndard que només cal parametritzar; <strong>cinc són diferencials</strong>, perquè depenen de com reparteix i cobra l'empresa:</p>
+      <ul class="llista">
+        <li><strong>HU05</strong> · Llista de preparació ordenada per ruta i per ubicació al magatzem.</li>
+        <li><strong>HU07</strong> · Assignació de cada comanda a una ruta, un vehicle i un conductor.</li>
+        <li><strong>HU08</strong> · Albarà signat pel client al mòbil del conductor.</li>
+        <li><strong>HU09</strong> · Cobrament i factura en el moment del lliurament.</li>
+        <li><strong>HU14</strong> · Quadre de cobraments, impagaments i marge per client i producte per a la direcció.</li>
+      </ul>
+      <p class="alt"><strong>Exemple (HU08):</strong> «Com a conductor, vull que el client signe l'albarà al mòbil en el moment del lliurament, per a no haver de dur els albarans en paper a l'oficina.»</p>
+      <p><strong>Dades diferencials</strong> que l'ERP ha de poder guardar: ruta i ordre de visita del client, vehicle i conductor, ubicació de l'article, forma de cobrament del client, estat de comprovació de la comanda, signatura i incidències del lliurament, i cobraments del conductor.</p>
+      <p><a class="boto boto-fosc" href="docs/requisits-erp.pdf" target="_blank" rel="noopener">Document complet de requisits (PDF)</a></p>
+    </div>
+
     <div class="part" id="referencies" role="group" aria-labelledby="t-referencies">
       <h3 id="t-referencies" data-pas="Fonts">Referències</h3>
       <ol class="refs">
         <li>Universitat Jaume I (2026). <em>EI1046/MT1046 Sistemes d'Informació Integrats</em>. Materials de teoria i de pràctiques, curs 2026/2027.</li>
         <li>Object Management Group (2011). <em>Business Process Model and Notation (BPMN), versió 2.0</em>. <a href="https://www.omg.org/spec/BPMN/2.0/" target="_blank" rel="noopener noreferrer">omg.org/spec/BPMN/2.0</a></li>
         <li>Tallyfy (2020). <em>8 Practical Business Process Improvement Ideas</em>. <a href="https://tallyfy.com/business-process-improvement-ideas/" target="_blank" rel="noopener noreferrer">tallyfy.com</a></li>
+        <li>Atlassian (s. d.). <em>Historias de usuario</em>. <a href="https://www.atlassian.com/es/agile/project-management/user-stories" target="_blank" rel="noopener noreferrer">atlassian.com</a></li>
         <li>Camunda. <em>Camunda Modeler</em>, eina de modelització BPMN. <a href="https://camunda.com/platform/modeler/" target="_blank" rel="noopener noreferrer">camunda.com</a></li>
       </ol>
     </div>
