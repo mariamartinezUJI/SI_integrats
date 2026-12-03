@@ -37,7 +37,7 @@
 
 <div class="hero hero-pagina">
   <div class="contenidor">
-    <h1>Selecció de l'ERP i anàlisi GAP</h1>
+    <h1>Selecció de l'ERP i proposta de parametrització</h1>
     <p class="subtitol">Selecció i parametrització</p>
     <p>Comparem Odoo i Microsoft Dynamics 365 Business Central amb una sol·licitud de proposta i una matriu ponderada, triem el producte i analitzem què cal adaptar perquè done suport al procés de la comanda al cobrament.</p>
   </div>
@@ -79,11 +79,24 @@
           </tbody>
         </table>
       </div>
-      <ul class="llista">
-        <li><strong>Cost del primer any:</strong> 41.401 € amb Odoo i 65.232 € amb Business Central (llicència de 35,90 € davant de 69,30 € per usuari i mes).</li>
-        <li><strong>Comanda feta pel client (HU01):</strong> Odoo la cobreix amb el portal de clients estàndard; Business Central necessita una extensió de tercers.</li>
-        <li><strong>On és millor Business Central:</strong> informes i quadre de direcció amb Power BI, accessibilitat i experiència sectorial de la implantadora.</li>
-      </ul>
+      <p>La taula següent compara els dos productes en les necessitats específiques del procés millorat, que són les que marquen la diferència entre ells:</p>
+      <div class="taula">
+        <table>
+          <caption><strong>Taula 5.</strong> Comparativa sobre les necessitats específiques del procés i justificació</caption>
+          <thead><tr><th scope="col">Necessitat del procés</th><th scope="col">Business Central</th><th scope="col">Odoo</th><th scope="col">Justificació</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">El client fa la comanda pel seu compte (HU01, M1)</th><td data-label="Business Central">3RD · extensió de portal o EDI</td><td data-label="Odoo">SUP · portal de clients i comerç B2B</td><td data-label="Justificació">Avantatge d'Odoo: la millora principal funciona sense mòduls externs i els clients no paguen llicència.</td></tr>
+          <tr><th scope="row">Comprovació abans de carregar (HU06, M3)</th><td data-label="Business Central">MOD · enviament de magatzem</td><td data-label="Odoo">MOD · punt de control de Qualitat</td><td data-label="Justificació">Empat: tots dos ho resolen configurant.</td></tr>
+          <tr><th scope="row">Albarà signat al mòbil (HU07, M4)</th><td data-label="Business Central">3RD · extensió de prova de lliurament</td><td data-label="Odoo">MOD · signatura a l'albarà d'eixida</td><td data-label="Justificació">Avantatge d'Odoo: es configura sense dependre d'un tercer.</td></tr>
+          <tr><th scope="row">Cobrar i facturar en el lliurament (HU08, M4)</th><td data-label="Business Central">MOD · aplicació mòbil</td><td data-label="Odoo">MOD · aplicació mòbil i diari per conductor</td><td data-label="Justificació">Empat: tots dos amb configuració.</td></tr>
+          <tr><th scope="row">Quadre de direcció (HU13, M6)</th><td data-label="Business Central">SUP · Power BI</td><td data-label="Odoo">MOD · taulers</td><td data-label="Justificació">Avantatge de Business Central: informes analítics de sèrie.</td></tr>
+          <tr><th scope="row">Extractes bancaris Norma 43 (M6)</th><td data-label="Business Central">MOD · format d'importació configurable</td><td data-label="Odoo">3RD · mòdul de la comunitat OCA</td><td data-label="Justificació">Avantatge de Business Central; en Odoo també es pot usar la sincronització bancària.</td></tr>
+          <tr><th scope="row">Estat de comprovació de la comanda (dada diferencial)</th><td data-label="Business Central">CST · extensió en AL</td><td data-label="Odoo">MOD · camp creat amb Studio</td><td data-label="Justificació">Avantatge d'Odoo: no cal programar.</td></tr>
+          <tr><th scope="row">Cost del primer any</th><td data-label="Business Central">65.232 €</td><td data-label="Odoo">41.401 €</td><td data-label="Justificació">Avantatge d'Odoo: 23.831 € menys (llicència de 35,90 € davant de 69,30 € per usuari i mes).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Business Central destaca en informes (Power BI), en accessibilitat i en l'experiència sectorial de la seua implantadora; Odoo cobreix millor les millores que depenen del client i del repartiment i té un cost molt menor.</p>
       <div class="botons">
         <a class="boto boto-fosc" href="docs/rfp-odoo.pdf" target="_blank" rel="noopener">RFP contestada · Odoo (PDF)</a>
         <a class="boto boto-fosc" href="docs/rfp-business-central.pdf" target="_blank" rel="noopener">RFP contestada · Business Central (PDF)</a>
@@ -96,7 +109,7 @@
       <p>Matriu simplificada amb els tipus de criteris de selecció del tema 5, amb almenys tres criteris de cada tipus i el seu pes. El detall de cada criteri és a la matriu d'avaluació.</p>
       <div class="taula">
         <table>
-          <caption><strong>Taula 5.</strong> Puntuació per tipus de criteri general (escala de 0 a 5)</caption>
+          <caption><strong>Taula 6.</strong> Puntuació per tipus de criteri general (escala de 0 a 5)</caption>
           <thead><tr><th scope="col">Tipus</th><th scope="col">Criteris</th><th scope="col">Business Central</th><th scope="col">Odoo</th></tr></thead>
           <tbody>
           <tr><th scope="row">Generals</th><td data-label="Criteris">Sector i grandària, presència a la zona, prestigi del producte</td><td data-label="Business Central">5,00</td><td data-label="Odoo">4,75</td></tr>
@@ -128,7 +141,7 @@
       <p>Revisem requisit a requisit si Odoo el cobreix, amb quin apartat i quines dades necessita. Quan no el cobreix de manera estàndard, indiquem el tipus d'adaptació: <strong>configuració bàsica</strong> (sense programar), <strong>canvis en l'execució</strong> (canvia com es fa el procés o s'afig un mòdul existent), <strong>desenvolupament a mida</strong> o <strong>no viable</strong>.</p>
       <div class="taula">
         <table>
-          <caption><strong>Taula 6.</strong> Anàlisi GAP de les històries d'usuari amb Odoo</caption>
+          <caption><strong>Taula 7.</strong> Anàlisi GAP de les històries d'usuari amb Odoo</caption>
           <thead><tr><th scope="col">HU</th><th scope="col">Cobertura</th><th scope="col">Apartat d'Odoo</th><th scope="col">Dades necessàries</th><th scope="col">Adaptació</th></tr></thead>
           <tbody>
           <tr><th scope="row">HU01 · Comanda feta pel client</th><td data-label="Cobertura">SUP</td><td data-label="Apartat d'Odoo">Portal de clients i comerç electrònic B2B</td><td data-label="Dades necessàries">Usuari de portal, llista de preus del client</td><td data-label="Adaptació">Configuració bàsica · connexió EDI no viable (vegeu baix)</td></tr>
@@ -149,7 +162,7 @@
       </div>
       <div class="taula">
         <table>
-          <caption><strong>Taula 7.</strong> Anàlisi GAP de les dades diferencials</caption>
+          <caption><strong>Taula 8.</strong> Anàlisi GAP de les dades diferencials</caption>
           <thead><tr><th scope="col">Dada</th><th scope="col">On es guarda a Odoo</th><th scope="col">Adaptació</th></tr></thead>
           <tbody>
           <tr><th scope="row">Accés del client a les comandes</th><td data-label="On es guarda a Odoo">Usuari de portal del client</td><td data-label="Adaptació">Configuració bàsica</td></tr>
