@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ca-valencia" data-pagina="Anàlisi i millora">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Mestral · Consultoria ERP</title>
+<meta name="description" content="Mestral, consultoria ERP: qui som, quins serveis oferim i el cas d'èxit de Distribuciones Albufera, S.L.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=10">
+<link rel="stylesheet" href="css/tema.css?v=10">
+</head><body>
+<a class="salta" href="#contingut">Salta al contingut</a>
+
+<header class="cap">
+  <div class="barra-cap">
+    <a class="logo" href="index.html" aria-label="Mestral, inici"><img src="img/logo.svg" alt="" width="30" height="30"><span>mestral<b>.</b></span></a>
+    <nav aria-label="Menú principal">
+      <a href="index.html">Inici</a>
+      <a href="cas.html">El cas</a>
+      <a href="analisi.html" aria-current="page">Anàlisi i millora</a>
+      <a href="seleccio.html">Selecció de l'ERP</a>
+      <a href="conclusions.html">Conclusions</a>
+    </nav>
+  </div>
+  <span class="progres" aria-hidden="true"></span>
+</header>
+
+<main id="contingut" tabindex="-1">
+
+<div class="hero hero-pagina">
+  <div class="contenidor">
+    <h1>Anàlisi i millora del procés</h1>
+    <p class="subtitol">Reenginyeria del procés</p>
+    <p>Revisem el procés de la comanda al cobrament tal com funciona hui, hi identifiquem els problemes activitat per activitat i proposem millores.</p>
+  </div>
+</div>
+
+<section id="pagina-analisi" aria-labelledby="t-analisi-pag">
+  <div class="contenidor">
+    <div class="lateral">
+      <h2 id="t-analisi-pag">De la comanda al cobrament</h2>
+      <nav class="subnav" aria-label="En aquesta pàgina">
+        <ol>
+          <li><a href="#as-is">Model AS-IS</a></li>
+          <li><a href="#problemes">Problemes</a></li>
+          <li><a href="#millores">Millores</a></li>
+          <li><a href="#to-be">Model TO-BE</a></li>
+          <li><a href="#requisits">Requisits de l'ERP</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <div class="part" id="as-is" role="group" aria-labelledby="t-as-is">
+      <h3 id="t-as-is" data-pas="Anàlisi · 1 / 5">Model AS-IS</h3>
+      <p>El procés actual, modelat en BPMN 2.0 amb els mateixos participants i carrils que el procés millorat. Cap tasca té suport d'un ERP: unes són manuals (llibreta i paper) i les altres es fan amb fulls d'Excel o amb el programa de facturació.</p>
+      <p>Els problemes que analitzem a continuació apareixen en aquestes tasques: <strong>P1</strong> en anotar i transcriure la comanda; <strong>P2</strong> en comprovar i reposar l'estoc amb l'Excel; <strong>P3</strong> en preparar la comanda sense comprovació; <strong>P4</strong> en l'albarà signat en paper; <strong>P5</strong> en la factura; i <strong>P6</strong> en la conciliació i el seguiment dels cobraments.</p>
+      <figure class="figura">
+        <div class="diagrama" tabindex="0" role="group" aria-label="Model AS-IS (es pot desplaçar horitzontalment)">
+          <img class="bpmn" src="img/as-is.svg" alt="Model AS-IS en BPMN 2.0 del procés de la comanda al cobrament, amb el participant Client i els carrils Comercial, Magatzem, Compres, Repartiment i Administració i finances" width="2630" height="900">
+        </div>
+        <figcaption><strong>Figura 3.</strong> Model AS-IS del procés de la comanda al cobrament. <a href="img/as-is.svg" target="_blank" rel="noopener">Obri la imatge a mida completa</a></figcaption>
+      </figure>
+    </div>
+
+    <div class="part" id="problemes" role="group" aria-labelledby="t-problemes">
+      <h3 id="t-problemes" data-pas="Anàlisi · 2 / 5">Identificació de problemes</h3>
+      <p>Revisem cada activitat per comprovar si es fa correctament, quins problemes presenta i on cal prendre decisions amb informació fiable. Cada fila mostra el problema; en obrir-la, l'anàlisi completa.</p>
+      <div class="acords" data-acords>
+        <p class="eines-acord"><button type="button" class="btn-text" data-desplega>Desplega-ho tot</button></p>
+        <details class="acord" open>
+          <summary><span class="num" aria-hidden="true">1</span><span class="titol"><strong>Comanda i registre</strong><span class="avanc">Transcripció manual i doble introducció de la comanda</span></span></summary>
+          <div class="acord-cos"><p>La comanda entra per tres canals (telèfon, WhatsApp o un comercial) i queda anotada en una llibreta; després Administració o Comercial la transcriu a mà al programa o a l'Excel. El pas no es fa de manera correcta: la mateixa dada s'escriu dues vegades i qualsevol error de transcripció arriba fins al lliurament, amb devolucions i clients enfadats.</p><p><strong>Conseqüència:</strong> Errors de producte o quantitat, devolucions i clients enfadats.</p></div>
+        </details>
+        <details class="acord">
+          <summary><span class="num" aria-hidden="true">2</span><span class="titol"><strong>Estoc</strong><span class="avanc">Estoc en Excel, actualitzat a final del dia</span></span></summary>
+          <div class="acord-cos"><p>Es comprova si hi ha gènere consultant un Excel que només s'actualitza a final del dia, de manera que la dada no és fiable durant la jornada. Ací hi ha una decisió clau (si hi ha estoc es prepara la comanda; si no, Compres repon) que es pren amb informació antiga.</p><p><strong>Conseqüència:</strong> Ruptures d'estoc no detectades i comandes que no es poden servir.</p></div>
+        </details>
+        <details class="acord">
+          <summary><span class="num" aria-hidden="true">3</span><span class="titol"><strong>Preparació</strong><span class="avanc">Preparació sense comprovació final, amb l'albarà en paper</span></span></summary>
+          <div class="acord-cos"><p>Magatzem arreplega els articles amb l'albarà en paper i agrupa la comanda per client i ruta. No hi ha cap comprovació final, de manera que els errors de les etapes anteriors apareixen ací o directament a casa del client.</p><p><strong>Conseqüència:</strong> Els errors arriben al client i provoquen devolucions.</p></div>
+        </details>
+        <details class="acord">
+          <summary><span class="num" aria-hidden="true">4</span><span class="titol"><strong>Rutes i lliurament</strong><span class="avanc">Albarans signats en paper que arriben tard a Administració</span></span></summary>
+          <div class="acord-cos"><p>Repartiment ix amb fulls de ruta i albarans en paper; el client signa l'albarà i les incidències s'anoten a mà. Els albarans signats arriben tard a l'oficina, la qual cosa retarda tota la facturació posterior. També és un punt de decisió: els clients petits paguen en el lliurament i la resta rep una factura mensual.</p><p><strong>Conseqüència:</strong> Factures amb dies o setmanes de retard i cobraments endarrerits.</p></div>
+        </details>
+        <details class="acord">
+          <summary><span class="num" aria-hidden="true">5</span><span class="titol"><strong>Facturació</strong><span class="avanc">Factures tardanes i creuaments manuals entre comanda, albarà i factura</span></span></summary>
+          <div class="acord-cos"><p>Administració rep els albarans signats, els revisa i factura amb un programa bàsic, sense connexió amb la comanda ni amb l'estoc. La majoria de clients rep una factura mensual que agrupa els albarans del mes; cal reunir-los tots abans de facturar i creuar-los a mà amb la comanda.</p><p><strong>Conseqüència:</strong> Facturació endarrerida i risc de discrepàncies amb l'albarà.</p></div>
+        </details>
+        <details class="acord">
+          <summary><span class="num" aria-hidden="true">6</span><span class="titol"><strong>Cobrament</strong><span class="avanc">Conciliació i seguiment de pendents fets a mà</span></span></summary>
+          <div class="acord-cos"><p>La majoria de clients paga a crèdit (per exemple, a 30 dies) per rebut domiciliat o transferència. Administració registra cada cobrament, el concilia a mà amb les factures i revisa a mà què queda pendent. Els impagaments es detecten tard, i la direcció depèn de dues persones d'Administració, les úniques que entenen els Excels, per saber el marge o la morositat.</p><p><strong>Conseqüència:</strong> Impagaments detectats tard, deute acumulat i més risc de morositat.</p></div>
+        </details>
+        </div>
+    </div>
+
+    <div class="part" id="millores" role="group" aria-labelledby="t-millores">
+      <h3 id="t-millores" data-pas="Anàlisi · 3 / 5">Propostes de millora</h3>
+      <p>Per a cada activitat proposem almenys una millora, aplicant els principis de reenginyeria de processos (BPR) i les categories de Tallyfy (2020), <a href="https://tallyfy.com/business-process-improvement-ideas/" target="_blank" rel="noopener noreferrer">«8 Practical Business Process Improvement Ideas»</a>. Cada millora resol el problema amb el mateix número (M1 respon a P1, i així successivament).</p>
+      <div class="acords" data-acords>
+        <p class="eines-acord"><button type="button" class="btn-text" data-desplega>Desplega-ho tot</button></p>
+        <details class="acord" open>
+          <summary><span class="num" aria-hidden="true">1</span><span class="titol"><strong>Comanda i registre</strong><span class="avanc">M1 · El client fa la comanda pel seu compte</span></span><span class="cat">Resolució de problemes</span></summary>
+          <div class="acord-cos"><p>El client fa la comanda des del dispositiu que use (tauleta o ordinador) o des del seu propi programa de gestió, i la comanda entra directament a l'ERP. Les que encara arriben per telèfon, televenda les registra directament al sistema. Desapareixen la llibreta i la transcripció a mà.</p><p><strong>Per què:</strong> S'elimina un pas redundant que només servia per repetir una dada i s'evita la principal font d'errors i devolucions.</p></div>
+        </details>
+        <details class="acord">
+          <summary><span class="num" aria-hidden="true">2</span><span class="titol"><strong>Estoc</strong><span class="avanc">M2 · Estoc actualitzat en temps real amb avís de reposició</span></span><span class="cat">Adopció de TIC</span></summary>
+          <div class="acord-cos"><p>Cada moviment (entrada de gènere, preparació, devolució) actualitza l'estoc automàticament, i el sistema avisa Compres quan un article baixa del mínim.</p><p><strong>Per què:</strong> La decisió «hi ha estoc?» es pren amb informació actual, es redueixen les ruptures i Compres repon abans que falte el producte.</p></div>
+        </details>
+        <details class="acord">
+          <summary><span class="num" aria-hidden="true">3</span><span class="titol"><strong>Preparació</strong><span class="avanc">M3 · Procediment únic de preparació amb comprovació final</span></span><span class="cat">Anàlisi i millora</span></summary>
+          <div class="acord-cos"><p>Tot el personal de magatzem treballa amb una mateixa llista de preparació, ordenada per ubicació, i la comanda es comprova abans de carregar-la.</p><p><strong>Per què:</strong> Estandarditzar la manera de preparar evita que cada persona ho faça diferent i detecta els errors al magatzem, abans que arriben al client.</p></div>
+        </details>
+        <details class="acord">
+          <summary><span class="num" aria-hidden="true">4</span><span class="titol"><strong>Rutes i lliurament</strong><span class="avanc">M4 · Albarà de lliurament digital</span></span><span class="cat">Resolució de problemes</span></summary>
+          <div class="acord-cos"><p>El client signa en un dispositiu mòbil del conductor i l'albarà arriba al sistema en el mateix moment. Ja no cal dur els albarans en paper a l'oficina.</p><p><strong>Per què:</strong> Elimina el coll d'ampolla de l'albarà que arriba tard i permet facturar i cobrar sense esperar el paper.</p></div>
+        </details>
+        <details class="acord">
+          <summary><span class="num" aria-hidden="true">5</span><span class="titol"><strong>Facturació</strong><span class="avanc">M5 · Factura generada a partir de l'albarà confirmat</span></span><span class="cat">Adopció de TIC</span></summary>
+          <div class="acord-cos"><p>La factura (també la mensual, que agrupa els albarans del mes) es genera al mateix sistema a partir de l'albarà confirmat, vinculada a la comanda i a l'estoc.</p><p><strong>Per què:</strong> Aprofita la facturació estàndard d'un ERP: no cal reunir els albarans ni creuar-los a mà, i la factura és coherent amb la comanda.</p></div>
+        </details>
+        <details class="acord">
+          <summary><span class="num" aria-hidden="true">6</span><span class="titol"><strong>Cobrament</strong><span class="avanc">M6 · Quadre de control de cobraments i marge per client</span></span><span class="cat">Noves necessitats</span></summary>
+          <div class="acord-cos"><p>La direcció consulta saldos pendents, avisos d'impagament i marge per client i producte sense demanar-los a Administració.</p><p><strong>Per què:</strong> Respon a l'estratègia (fidelitzar, créixer sense ampliar la plantilla, menys paper i menys Excel) i a les preocupacions de la direcció: detectar abans els impagaments i conéixer el marge.</p></div>
+        </details>
+        </div>
+      <h4>Resum: problemes i millores</h4>
+      <div class="taula">
+        <table>
+          <caption><strong>Taula 2.</strong> Problema detectat, millora proposada i categoria de millora per activitat</caption>
+          <thead><tr><th scope="col">Activitat</th><th scope="col">Problema detectat</th><th scope="col">Millora proposada</th><th scope="col">Categoria</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">1 · Comanda i registre</th><td data-label="Problema detectat">P1 · Transcripció manual i doble introducció de la comanda</td><td data-label="Millora proposada">M1 · El client fa la comanda pel seu compte, sense transcripció</td><td data-label="Categoria">Resolució de problemes <span class="nota">(eliminar tasques redundants)</span></td></tr>
+          <tr><th scope="row">2 · Estoc</th><td data-label="Problema detectat">P2 · Estoc en Excel, actualitzat a final del dia</td><td data-label="Millora proposada">M2 · Estoc actualitzat en temps real amb avís de reposició</td><td data-label="Categoria">Adopció de programari o TIC <span class="nota">(automatització)</span></td></tr>
+          <tr><th scope="row">3 · Preparació</th><td data-label="Problema detectat">P3 · Preparació sense comprovació final, amb l'albarà en paper</td><td data-label="Millora proposada">M3 · Procediment únic de preparació amb comprovació final</td><td data-label="Categoria">Anàlisi i millora <span class="nota">(estandarditzar el procés)</span></td></tr>
+          <tr><th scope="row">4 · Rutes i lliurament</th><td data-label="Problema detectat">P4 · Albarans signats en paper que arriben tard a Administració</td><td data-label="Millora proposada">M4 · Albarà de lliurament digital</td><td data-label="Categoria">Resolució de problemes <span class="nota">(eliminar documentació i passos innecessaris)</span></td></tr>
+          <tr><th scope="row">5 · Facturació</th><td data-label="Problema detectat">P5 · Factures tardanes i creuaments manuals entre comanda, albarà i factura</td><td data-label="Millora proposada">M5 · Factura generada a partir de l'albarà confirmat</td><td data-label="Categoria">Adopció de programari o TIC <span class="nota">(adaptació a la funcionalitat del programari)</span></td></tr>
+          <tr><th scope="row">6 · Cobrament</th><td data-label="Problema detectat">P6 · Conciliació i seguiment de pendents fets a mà</td><td data-label="Millora proposada">M6 · Quadre de control de cobraments i marge per client</td><td data-label="Categoria">Noves necessitats del negoci <span class="nota">(estratègia de l'empresa)</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="part" id="to-be" role="group" aria-labelledby="t-to-be">
+      <h3 id="t-to-be" data-pas="Anàlisi · 4 / 5">Model TO-BE</h3>
+      <p>El procés millorat, modelat en BPMN 2.0 amb Camunda. Cada carril és un departament de l'empresa; el client és un participant extern que es comunica amb missatges. El model incorpora les millores M1 a M6. L'assignació de rutes es manté com fins ara, perquè l'empresa la gestiona internament.</p>
+      <p><strong>Activitats amb suport de l'ERP:</strong> les tasques en blau. La icona de dalt a l'esquerra indica el tipus:</p>
+      <ul class="llista">
+        <li><strong>Tasca d'usuari:</strong> una persona la fa amb l'ERP.</li>
+        <li><strong>Tasca de servei:</strong> la fa l'ERP automàticament.</li>
+        <li><strong>Tasca d'enviament:</strong> l'ERP envia un missatge al client.</li>
+        <li><strong>Tasca manual:</strong> una persona la fa sense cap sistema (en blanc).</li>
+      </ul>
+      <figure class="figura">
+        <div class="diagrama" tabindex="0" role="group" aria-label="Model TO-BE (es pot desplaçar horitzontalment)">
+          <img class="bpmn" src="img/to-be.svg?v=10" alt="Model TO-BE en BPMN 2.0 del procés de la comanda al cobrament, amb el participant Client i els carrils Comercial, Magatzem, Compres, Repartiment i Administració i finances" width="2890" height="1030">
+        </div>
+        <figcaption><strong>Figura 4.</strong> Model TO-BE del procés de la comanda al cobrament. <a href="img/to-be.svg?v=10" target="_blank" rel="noopener">Obri la imatge a mida completa</a></figcaption>
+      </figure>
+    </div>
+
+    <div class="part" id="requisits" role="group" aria-labelledby="t-requisits">
+      <h3 id="t-requisits" data-pas="Anàlisi · 5 / 5">Requisits de l'ERP</h3>
+      <p>Per a cada tasca del model TO-BE que fa l'ERP hem redactat una història d'usuari amb criteris d'acceptació: <strong>13 en total</strong>. Nou són funcions estàndard que només cal parametritzar; <strong>quatre són diferencials</strong>, perquè depenen de com treballa l'empresa amb els seus clients:</p>
+      <ul class="llista">
+        <li><strong>HU01</strong> · El client fa la comanda des de la seua tauleta, ordinador o programa de gestió.</li>
+        <li><strong>HU07</strong> · Albarà signat pel client al mòbil del conductor.</li>
+        <li><strong>HU08</strong> · Cobrament i factura en el moment del lliurament.</li>
+        <li><strong>HU13</strong> · Quadre de cobraments, impagaments i marge per client i producte per a la direcció.</li>
+      </ul>
+      <p class="alt"><strong>Exemple (HU07):</strong> «Com a conductor, vull que el client signe l'albarà al mòbil en el moment del lliurament, per a no haver de dur els albarans en paper a l'oficina.»</p>
+      <p><strong>Dades diferencials</strong> que l'ERP ha de poder guardar: accés del client a les comandes en línia, forma de cobrament del client, estat de comprovació de la comanda, signatura i incidències del lliurament, i cobraments del conductor.</p>
+      <p><a class="boto boto-fosc" href="docs/requisits-erp.pdf?v=10" target="_blank" rel="noopener">Document complet de requisits (PDF)</a></p>
+    </div>
+
+  <nav class="pager" aria-label="Navegació entre pàgines">
+    <a href="cas.html" rel="prev">← El client i el procés</a>
+    <a href="seleccio.html" rel="next">Selecció de l'ERP →</a>
+  </nav>
+  </div>
+</section>
+
+</main>
+
+<footer class="peu">
+  <div class="contenidor">
+    <p class="avis">Projecte amb finalitats acadèmiques</p>
+    <p><small>Projecte de l'assignatura EI/MT1046 Sistemes d'Informació Integrats · Universitat Jaume I · Curs 2026/2027</small></p>
+  </div>
+</footer>
+
+<script src="js/main.js?v=10"></script>
+<script src="js/fx.js?v=10"></script>
+</body>
+</html>
