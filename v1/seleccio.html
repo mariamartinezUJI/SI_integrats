@@ -28,6 +28,7 @@
         <li><a href="cas.html">El cas</a></li>
         <li><a href="analisi.html">Anàlisi i millora</a></li>
         <li><a href="seleccio.html" aria-current="page">Selecció de l'ERP</a></li>
+        <li><a href="conclusions.html">Conclusions</a></li>
       </ul>
     </nav>
   </div>
@@ -54,7 +55,6 @@
           <li><a href="#seleccio">Selecció</a></li>
           <li><a href="#gap">Anàlisi GAP</a></li>
           <li><a href="#parametritzacio">Parametrització</a></li>
-          <li><a href="#referencies">Referències</a></li>
         </ol>
       </nav>
     </div>
@@ -65,7 +65,7 @@
       <p>Les respostes es puntuen en una matriu ponderada. Els dos productes compleixen els quatre criteris excloents: pressupost màxim de 75.000 € el primer any, suport a la Comunitat Valenciana, migració de les dades actuals i connexió per API.</p>
       <div class="taula">
         <table>
-          <caption><strong>Taula 4.</strong> Puntuació de cada bloc de la matriu (escala de 0 a 5)</caption>
+          <caption><strong>Taula 3.</strong> Puntuació de cada bloc de la matriu (escala de 0 a 5)</caption>
           <thead><tr><th scope="col">Bloc</th><th scope="col">Pes</th><th scope="col">Business Central</th><th scope="col">Odoo</th></tr></thead>
           <tbody>
           <tr><th scope="row">Criteris econòmics</th><td data-label="Pes">5</td><td data-label="Business Central">0,73</td><td data-label="Odoo">5,00</td></tr>
@@ -82,7 +82,7 @@
       <p>La taula següent compara els dos productes en les necessitats específiques del procés millorat, que són les que marquen la diferència entre ells:</p>
       <div class="taula">
         <table>
-          <caption><strong>Taula 5.</strong> Comparativa sobre les necessitats específiques del procés i justificació</caption>
+          <caption><strong>Taula 4.</strong> Comparativa sobre les necessitats específiques del procés i justificació</caption>
           <thead><tr><th scope="col">Necessitat del procés</th><th scope="col">Business Central</th><th scope="col">Odoo</th><th scope="col">Justificació</th></tr></thead>
           <tbody>
           <tr><th scope="row">El client fa la comanda pel seu compte (HU01, M1)</th><td data-label="Business Central">3RD · extensió de portal o EDI</td><td data-label="Odoo">SUP · portal de clients i comerç B2B</td><td data-label="Justificació">Avantatge d'Odoo: la millora principal funciona sense mòduls externs i els clients no paguen llicència.</td></tr>
@@ -109,7 +109,7 @@
       <p>Matriu simplificada amb els tipus de criteris de selecció del tema 5, amb almenys tres criteris de cada tipus i el seu pes. El detall de cada criteri és a la matriu d'avaluació.</p>
       <div class="taula">
         <table>
-          <caption><strong>Taula 6.</strong> Puntuació per tipus de criteri general (escala de 0 a 5)</caption>
+          <caption><strong>Taula 5.</strong> Puntuació per tipus de criteri general (escala de 0 a 5)</caption>
           <thead><tr><th scope="col">Tipus</th><th scope="col">Criteris</th><th scope="col">Business Central</th><th scope="col">Odoo</th></tr></thead>
           <tbody>
           <tr><th scope="row">Generals</th><td data-label="Criteris">Sector i grandària, presència a la zona, prestigi del producte</td><td data-label="Business Central">5,00</td><td data-label="Odoo">4,75</td></tr>
@@ -141,7 +141,7 @@
       <p>Revisem requisit a requisit si Odoo el cobreix, amb quin apartat i quines dades necessita. Quan no el cobreix de manera estàndard, indiquem el tipus d'adaptació: <strong>configuració bàsica</strong> (sense programar), <strong>canvis en l'execució</strong> (canvia com es fa el procés o s'afig un mòdul existent), <strong>desenvolupament a mida</strong> o <strong>no viable</strong>.</p>
       <div class="taula">
         <table>
-          <caption><strong>Taula 7.</strong> Anàlisi GAP de les històries d'usuari amb Odoo</caption>
+          <caption><strong>Taula 6.</strong> Anàlisi GAP de les històries d'usuari amb Odoo</caption>
           <thead><tr><th scope="col">HU</th><th scope="col">Cobertura</th><th scope="col">Apartat d'Odoo</th><th scope="col">Dades necessàries</th><th scope="col">Adaptació</th></tr></thead>
           <tbody>
           <tr><th scope="row">HU01 · Comanda feta pel client</th><td data-label="Cobertura">SUP</td><td data-label="Apartat d'Odoo">Portal de clients i comerç electrònic B2B</td><td data-label="Dades necessàries">Usuari de portal, llista de preus del client</td><td data-label="Adaptació">Configuració bàsica · connexió EDI no viable (vegeu baix)</td></tr>
@@ -162,7 +162,7 @@
       </div>
       <div class="taula">
         <table>
-          <caption><strong>Taula 8.</strong> Anàlisi GAP de les dades diferencials</caption>
+          <caption><strong>Taula 7.</strong> Anàlisi GAP de les dades diferencials</caption>
           <thead><tr><th scope="col">Dada</th><th scope="col">On es guarda a Odoo</th><th scope="col">Adaptació</th></tr></thead>
           <tbody>
           <tr><th scope="row">Accés del client a les comandes</th><td data-label="On es guarda a Odoo">Usuari de portal del client</td><td data-label="Adaptació">Configuració bàsica</td></tr>
@@ -194,21 +194,9 @@
       </ul>
     </div>
 
-    <div class="part" id="referencies" role="group" aria-labelledby="t-referencies">
-      <h3 id="t-referencies" data-pas="Fonts">Referències</h3>
-      <ol class="refs">
-        <li>Universitat Jaume I (2026). <em>EI1046/MT1046 Sistemes d'Informació Integrats</em>. Tema 5: selecció i implantació d'ERP, i materials de pràctiques, curs 2026/2027.</li>
-        <li>Martínez, S. (2012). <em>15 criterios para la elección del proveedor de software</em>. Mundo.erp. <a href="http://mundoerp.com/blog/15-criterios-para-eleccion-proveedor-de-software/" target="_blank" rel="noopener noreferrer">mundoerp.com</a></li>
-        <li>Technology Evaluation Centers. <em>Software RFP templates</em>. <a href="https://www.technologyevaluation.com/selection-tools/p/rfp-templates" target="_blank" rel="noopener noreferrer">technologyevaluation.com</a></li>
-        <li>Odoo S.A. <em>Odoo Pricing</em>. <a href="https://www.odoo.com/pricing" target="_blank" rel="noopener noreferrer">odoo.com/pricing</a></li>
-        <li>Microsoft. <em>Dynamics 365 Business Central pricing</em>. <a href="https://www.microsoft.com/en-ie/dynamics-365/products/business-central/pricing" target="_blank" rel="noopener noreferrer">microsoft.com</a></li>
-        <li>Odoo Community Association. <em>l10n_es_account_statement_import_n43</em> (importació d'extractes Norma 43). <a href="https://apps.odoo.com/apps/modules/17.0/l10n_es_account_statement_import_n43" target="_blank" rel="noopener noreferrer">apps.odoo.com</a></li>
-      </ol>
-    </div>
-
   <nav class="pager" aria-label="Navegació entre pàgines">
     <a href="analisi.html" rel="prev">← Anàlisi i millora</a>
-    <span></span>
+    <a href="conclusions.html" rel="next">Resultats i conclusions →</a>
   </nav>
   </div>
 </section>
